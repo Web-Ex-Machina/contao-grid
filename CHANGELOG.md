@@ -1,6 +1,11 @@
 Extension "Grid" for Contao Open Source CMS
 ========
 
+2.0.1 - 2026-12-yy
+---
+- ADDED : Migration from 1.x: grid items are nested under their `grid-start` element and the `grid-stop` elements are deleted. Element IDs are kept, so the `grid_items` settings still apply
+- FIXED : An element of an article (or any parent other than `tl_content`) was treated as a grid item when a `grid-start` element had the same ID as its parent ("The grid doesn't exists.")
+
 2.x - 2026-06-yy
 ---
 - UPDATED: Compatibility with Contao 5.7
