@@ -67,6 +67,11 @@ class GridElementsWrapper
             return $strBuffer;
         }
 
+        // Grid items are nested under their grid-start: an element of an article, news, ... is not one
+        if ('tl_content' !== $objElement->ptable) {
+            return $strBuffer;
+        }
+
         // If item parent is not a grid, return the item
         $objParent = ContentModel::findOneById($objElement->pid);
 
